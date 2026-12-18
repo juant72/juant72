@@ -1,76 +1,54 @@
-<h1 align="center">Hi 👋, I'm Juan Tapia</h1>
-<h3 align="center">Principal Blockchain & Web3 Developer | Smart Contracts Architect | Innovator on Ethereum & Solana</h3>
+<h1 align="center">Hi, I'm Juan Tapia 👋</h1>
 
 <p align="center">
-🚀 I'm the founder and lead architect at <strong>Encrypia</strong>, a multi-platform initiative reshaping digital services with blockchain technology. <br/>
-🔗 My mission: to create scalable, secure, and user-empowered Web3 solutions that redefine healthcare, real estate, and finance.
+  <strong>Principal Blockchain &amp; Web3 Developer · Smart Contract Architect</strong><br/>
+  Building secure, scalable, developer-first products across Ethereum and Solana.
 </p>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=juant72&label=Profile%20views&color=0e75b6&style=flat" alt="juant72" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=juant72&theme=tokyonight" alt="juant72" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/juant72" target="blank"><img src="https://img.shields.io/twitter/follow/juant72?logo=twitter&style=for-the-badge" alt="juant72" /></a> </p>
-
----
-
-### 🔭 Current Focus
-
-- 🧠 **Blockchain Architect** with deep experience in **Rust**, **Solidity**, and protocol design.
-- 🏥 Creator of **Clinitia**, a decentralized appointment and medical records platform.
-- 🏠 Founder of **Deeds3**, an NFT-based real estate and property ownership platform.
-- 🚀 Launchpad builder with **Actyvo**, enabling transparent ICOs with KYC and utility integration.
-- 💡 Working on making blockchain tools easier to use—similar to Alchemy/Quicknode—but open, efficient and developer-first.
-
----
-
-### ⚒️ My Stack
-
-- **Languages**: Rust · Solidity · TypeScript · JavaScript · Go · SQL · C#
-- **Frameworks & Tools**: Hardhat · Foundry · Next.js · React · TailwindCSS · Shadcn · Ethers.js · Web3.js
-- **Infra**: Docker · Kubernetes · GCP · AWS · ScyllaDB · PostgreSQL · Redis · MongoDB
-- **Testing & DevOps**: GitHub Actions · Jest · Mocha · Postman · CI/CD · Web3modal
-- **Security**: Smart Contract Auditing · Gas Optimization · EVM Deep Debugging
-
----
-
-### 📫 Connect with me
-
-<p align="left">
-<a href="https://twitter.com/juant72" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="juant72" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/juanadriantapia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="juanadriantapia" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/8638360" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="8638360" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/juant72" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="juant72" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/juantapia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="juantapia" height="30" width="40" /></a>
-</p>
-
-📧 Email: **juant72@gmail.com**  
-🌐 Projects: [https://github.com/juant72](https://github.com/juant72)  
-🧭 Website: [https://encrypia.com](https://encrypia.com)
-
----
-
-### 🛠 Languages and Tools
-
-<!-- This section stays the same as you already have an extensive list -->
-<!-- You can paste the original tool logos section here as-is -->
-
----
-
-### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juant72&show_icons=true&locale=en&theme=tokyonight" alt="juant72 stats"/>
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=juant72&theme=tokyonight" alt="juant72 streak"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=juant72&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="juant72 top langs"/>
+  <a href="https://encrypia.com">Encrypia</a> ·
+  <a href="https://linkedin.com/in/juanadriantapia">LinkedIn</a> ·
+  <a href="https://twitter.com/juant72">X / Twitter</a> ·
+  <a href="mailto:juant72@gmail.com">Email</a>
 </p>
 
 ---
 
-### 🧠 Quote I Live By
+### About
 
-> "He who dares not offend cannot be honest." – Thomas Paine  
-> _Mi abuela decía: el que dice la verdad no necesita memoria._
+I'm the founder and lead architect at **[Encrypia](https://encrypia.com)**, where I work on blockchain products designed to give people more control over digital services. My focus spans protocol design, smart contracts, and practical Web3 experiences in healthcare, real estate, and finance.
 
+### What I'm building
+
+- **Clinitia** — a decentralized platform for medical appointments and records.
+- **Deeds3** — an NFT-based approach to real-estate ownership.
+- **Actyvo** — a launchpad for transparent ICOs with KYC and utility integrations.
+- **Open blockchain infrastructure** — developer-first tooling inspired by services like Alchemy and QuickNode.
+
+### Toolbox
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Rust · Solidity · TypeScript · JavaScript · Go · SQL · C# |
+| **Web3** | Ethereum · Solana · Hardhat · Foundry · Ethers.js · Web3.js |
+| **Frontend** | React · Next.js · Tailwind CSS · shadcn/ui |
+| **Infrastructure** | Docker · Kubernetes · GCP · AWS · ScyllaDB · PostgreSQL · Redis · MongoDB |
+| **Testing & delivery** | GitHub Actions · Jest · Mocha · Postman · CI/CD |
+| **Specialties** | Smart-contract security · Gas optimization · EVM debugging |
+
+### Find me around the web
+
+<p>
+  <a href="https://stackoverflow.com/users/8638360">Stack Overflow</a> ·
+  <a href="https://www.hackerrank.com/juant72">HackerRank</a> ·
+  <a href="https://www.leetcode.com/juantapia">LeetCode</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=juant72&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="Juan's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=juant72&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165"/>
+</p>
+
+<p align="center"><em>“El que dice la verdad no necesita memoria.” — Mi abuela</em></p>
