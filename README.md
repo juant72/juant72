@@ -50,9 +50,10 @@ I'm the founder and technical lead at **[Encrypia Labs](https://www.encrypia.com
 
 ---
 
+### Public GitHub activity
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juant72&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="Juan's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=juant72&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=juant72&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="Juan's public GitHub statistics" height="165"/>
 </p>
 
 <p align="center"><em>“El que dice la verdad no necesita memoria.” — Mi abuela</em></p>
