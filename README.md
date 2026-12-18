@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Juan Tapia 👋</h1>
 
 <p align="center">
-  <strong>Principal Blockchain &amp; Web3 Developer · Smart Contract Architect</strong><br/>
-  Building secure, scalable, developer-first products across Ethereum and Solana.
+  <strong>Principal Blockchain &amp; Web3 Developer · Protocol Architect</strong><br/>
+  Designing financial infrastructure, trading platforms, and distributed protocols.
 </p>
 
 <p align="center">
@@ -16,14 +16,18 @@
 
 ### About
 
-I'm the founder and lead architect at **[Encrypia](https://encrypia.com)**, where I work on blockchain products designed to give people more control over digital services. My focus spans protocol design, smart contracts, and practical Web3 experiences in healthcare, real estate, and finance.
+I'm the founder and technical lead at **[Encrypia Labs](https://www.encrypia.com)**. My work connects cryptographic research with product architecture across autonomous systems, financial infrastructure, and distributed protocols.
 
-### What I'm building
+### Current projects
 
-- **Clinitia** — a decentralized platform for medical appointments and records.
-- **Deeds3** — an NFT-based approach to real-estate ownership.
-- **Actyvo** — a launchpad for transparent ICOs with KYC and utility integrations.
-- **Open blockchain infrastructure** — developer-first tooling inspired by services like Alchemy and QuickNode.
+- **[Zeqron](https://www.zeqron.com)** — a semantic coordination protocol for people, organizations, and autonomous agents, built around DAG-based coordination, semantic zones, and post-quantum cryptography.
+- **[Fulxion](https://fulxion.encrypia.com/en)** — financial infrastructure for payments, trading, and digital-asset management.
+
+### Selected projects
+
+- **[Clinitia](https://github.com/juant72/clinitia-web3)** — a Web3 platform for medical appointments and records.
+- **[Deed3](https://github.com/juant72/deed3)** — NFT-based real-estate ownership and transactions.
+- **Actyvo** — a launchpad concept for transparent ICOs with KYC and utility integrations.
 
 ### Toolbox
 
